@@ -7,16 +7,13 @@ Grouping of students based on their unique courses.
 **Cohort**
 A set of transcripts analyzed on a certain run.
 **Course**
-A prescribed number of lessons, lectures, and material covered to meet the requirements of a
-specific degree.
+A prescribed number of lessons, lectures, and material covered to meet the requirements of a specific degree.
 **Course Description**
-Elements of a course described in a transcript. These include a unique code, name and credit
-hours.
+Elements of a course described in a transcript. These include a unique code, name and credit hours.
 **Course Equivalency**
 Description of how one course relates to another course.
 **Course-Sorted Transcript**
-A record of a student’s academic performance detailing courses taken and grades attained during
-a student’s time of study.
+A record of a student’s academic performance detailing courses taken and grades attained during a student’s time of study.
 **Distribution**
 An arrangement of values of a variable showing their observed frequency of occurrence.
 **Grade**
@@ -34,5 +31,4 @@ An outline/model by which a student's year of study is determined.
 **Raw Distribution**
 The number of students per course, categorized by their grades.
 **Transcript**
-A documentation of a student's academic record. It includes a list of courses taken by the student,
-course details, and grades received by the student. (See also: course-sorted transcript)
+A documentation of a student's academic record. It includes a list of courses taken by the student, course details, and grades received by the student. (See also: course-sorted transcript)
