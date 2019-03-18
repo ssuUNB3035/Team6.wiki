@@ -1,0 +1,38 @@
+**Area**
+A discipline of study made up of different courses. For example, Math is an area.
+**Area Distribution**
+Visual representation of data showing students' performance in a specific discipline.
+**Binning Criteria**
+Grouping of students based on their unique courses.
+**Cohort**
+A set of transcripts analyzed on a certain run.
+**Course**
+A prescribed number of lessons, lectures, and material covered to meet the requirements of a
+specific degree.
+**Course Description**
+Elements of a course described in a transcript. These include a unique code, name and credit
+hours.
+**Course Equivalency**
+Description of how one course relates to another course.
+**Course-Sorted Transcript**
+A record of a student’s academic performance detailing courses taken and grades attained during
+a student’s time of study.
+**Distribution**
+An arrangement of values of a variable showing their observed frequency of occurrence.
+**Grade**
+A mark assigned to a student to indicate their performance in a particular course.
+**Grade Distribution**
+A representation of how frequently different grades occur.
+**Level Schema**
+The specified parameters of grades (fails, marginal, meets, exceeds, other).
+**Office Administrator**
+Prepares and provides individual transcripts or a folder of transcripts.
+**Program Coordinator**
+The person in charge of a specific discipline; the main user of the program.
+**Rank Schema**
+An outline/model by which a student's year of study is determined.
+**Raw Distribution**
+The number of students per course, categorized by their grades.
+**Transcript**
+A documentation of a student's academic record. It includes a list of courses taken by the student,
+course details, and grades received by the student. (See also: course-sorted transcript)
